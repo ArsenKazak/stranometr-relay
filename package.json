@@ -1,0 +1,12 @@
+{
+  "name": "stranometr-relay",
+  "version": "1.0.0",
+  "description": "Lightweight WebSocket relay server with room codes for Stranometr",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
